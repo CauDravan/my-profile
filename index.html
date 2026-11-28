@@ -3,453 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Catdougan</title>
-
+    <meta name="description" content="Catdougan (CD) - game developer and artist.">
+    <meta name="theme-color" content="#fff5f8">
     <link rel="icon" type="image/png" href="assets/favicon.png">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <!-- ==================== NAVBAR ==================== -->
-
-    <header class="navbar">
-
-        <a href="#top" class="logo">
-            CD <span>♡</span>
-        </a>
-
-        <nav class="nav-links">
-            <a href="#about">
-                <span>01</span>
-                About
-            </a>
-
-            <a href="#works">
-                <span>02</span>
-                Works
-            </a>
-
-            <a href="#links">
-                <span>03</span>
-                Links
-            </a>
-        </nav>
-
-    </header>
-
-
-    <main id="top">
-
-        <!-- ==================== HERO ==================== -->
-
-        <section class="hero">
-
-            <span class="decoration decoration-1">✦</span>
-            <span class="decoration decoration-2">♡</span>
-            <span class="decoration decoration-3">·</span>
-
-            <div class="hero-content">
-
-                <div class="avatar-wrapper">
-                    <div class="avatar-bg"></div>
-
-                    <img
-                        src="assets/avatar.png"
-                        alt="CD avatar"
-                        class="avatar"
-                    >
-                </div>
-
-                <p class="hero-greeting">
-                    hai, I'm <strong>CD</strong> ♡
-                </p>
-
-                <h1>
-                    Game Developer
-                    <br>
-                    <span>& Artist</span>
-                </h1>
-
-                <p class="hero-description">
-                    I like making games, drawing things,
-                    <br>
-                    and creating stuff I find interesting.
-                </p>
-
-                <a href="#works" class="main-button">
-                    <span>SEE MY WORK</span>
-                    <span class="button-arrow">↓</span>
-                </a>
-
+    <main>
+        <header class="intro">
+            <img src="assets/avatar.png" alt="Catdougan avatar" class="avatar" width="88" height="88" fetchpriority="high" decoding="async">
+            <div>
+                <h1>Catdougan</h1>
+                <p>Game developer and artist. I make small games, draw, and analyse what makes games hard.</p>
             </div>
+        </header>
 
+        <section aria-labelledby="where">
+            <h2 id="where">Where I work</h2>
+            <ul class="places">
+                <li>
+                    <a href="https://teamcats.notion.site/CMO-352ff8c2399b80d38cd5f19efca9c3b4" target="_blank" rel="noopener noreferrer">
+                        <strong>CMO</strong>
+                        <span>Difficulty analysis of video games.</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://teamcats.notion.site/Development-356ff8c2399b8037b569c2c4914f03a8" target="_blank" rel="noopener noreferrer">
+                        <strong>Development</strong>
+                        <span>Where my games get built, and where their wikis will live once one is released.</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://teamcats.notion.site/Experiment-425ff8c2399b802db1dac933644410d7" target="_blank" rel="noopener noreferrer">
+                        <strong>Experiment</strong>
+                        <span>Experiments with games I love.</span>
+                    </a>
+                </li>
+            </ul>
         </section>
-
-
-        <!-- ==================== ABOUT ==================== -->
-
-        <section class="about-section" id="about">
-
-            <div class="section-number">
-                01
-            </div>
-
-            <div class="section-content">
-
-                <p class="section-label">
-                    A LITTLE ABOUT ME
-                </p>
-
-                <h2>
-                    Hello there ♡
-                </h2>
-
-                <p class="section-description">
-                    I'm CD, a game developer and artist
-                    who enjoys making games, experimenting
-                    with ideas, and drawing characters.
-                </p>
-
-                <p class="section-description">
-                    I mostly work with Godot, create
-                    ADOFAI charts, and draw whenever
-                    I have something in mind.
-                </p>
-
-            </div>
-
-            <div class="section-decoration">
-                ♡
-            </div>
-
-        </section>
-
-
-        <!-- ==================== WORKS ==================== -->
-
-        <section class="works-section" id="works">
-
-            <div class="section-heading">
-
-                <div class="section-number">
-                    02
-                </div>
-
-                <div>
-                    <p class="section-label">
-                        THINGS I MAKE
-                    </p>
-
-                    <h2>
-                        My Works
-                    </h2>
-                </div>
-
-            </div>
-
-
-            <div class="work-links">
-
-                <!-- ==================== GITHUB ==================== -->
-
-                <a
-                    href="https://github.com/CauDravan"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="work-card github-card"
-                >
-
-                    <div class="work-icon">
-                        <img
-                            src="https://cdn.simpleicons.org/github/181717"
-                            alt="GitHub"
-                        >
-                    </div>
-
-                    <div class="work-info">
-                        <span class="work-number">02 / A</span>
-                        <h3>GitHub</h3>
-                        <p>Projects, code & experiments</p>
-                    </div>
-
-                    <span class="work-arrow">↗</span>
-
-                </a>
-
-
-                <!-- ==================== EXPERIMENT GAMES ==================== -->
-
-                <a
-                    href="https://drive.google.com/drive/folders/1-iU4dHou4OdetJVPUu4HOskM89XVPzfE?usp=sharing"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="work-card sheets-card"
-                >
-
-                    <div class="work-icon">
-                        <img
-                            src="https://cdn.simpleicons.org/googlesheets/34A853"
-                            alt="Google Sheets"
-                        >
-                    </div>
-
-                    <div class="work-info">
-                        <span class="work-number">02 / B</span>
-                        <h3>Experiment Games</h3>
-                        <p>Small games & experimental builds</p>
-                    </div>
-
-                    <span class="work-arrow">↗</span>
-
-                </a>
-
-
-                <!-- ==================== ITCH.IO ==================== -->
-
-                <a
-                    href="https://caudravan.itch.io/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="work-card itch-card"
-                >
-
-                    <div class="work-icon itch-icon">
-                        <img
-                            src="https://cdn.simpleicons.org/itchdotio/FA5C5C"
-                            alt="itch.io"
-                        >
-                    </div>
-
-                    <div class="work-info">
-                        <div class="work-title-row">
-                            <span class="work-number">02 / C</span>
-                            <span class="work-tag">GAMES</span>
-                        </div>
-
-                        <h3>itch.io</h3>
-                        <p>Playable games & releases</p>
-                    </div>
-
-                    <span class="work-arrow">↗</span>
-
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- ==================== LINKS ==================== -->
-
-        <section class="links-section" id="links">
-
-            <div class="section-heading">
-
-                <div class="section-number">
-                    03
-                </div>
-
-                <div>
-                    <p class="section-label">
-                        FIND ME
-                    </p>
-
-                    <h2>
-                        Around the internet
-                    </h2>
-                </div>
-
-            </div>
-
-
-            <div class="social-links">
-
-                <!-- ==================== PIXIV ==================== -->
-
-                <a
-                    href="https://www.pixiv.net/en/users/62635387"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="social-card pixiv-card"
-                >
-
-                    <div class="social-icon">
-                        <img
-                            src="https://cdn.simpleicons.org/pixiv/0096FA"
-                            alt="Pixiv"
-                        >
-                    </div>
-
-                    <div class="social-info">
-                        <span class="social-number">03 / A</span>
-                        <h3>Pixiv</h3>
-                        <p>Art & illustrations</p>
-                    </div>
-
-                    <span class="social-arrow">↗</span>
-
-                </a>
-
-
-                <!-- ==================== YOUTUBE ==================== -->
-
-                <a
-                    href="https://www.youtube.com/@caudravan"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="social-card youtube-card"
-                >
-
-                    <div class="social-icon">
-                        <img
-                            src="https://cdn.simpleicons.org/youtube/FF0000"
-                            alt="YouTube"
-                        >
-                    </div>
-
-                    <div class="social-info">
-                        <span class="social-number">03 / B</span>
-                        <h3>YouTube</h3>
-                        <p>Gameplay videos</p>
-                    </div>
-
-                    <span class="social-arrow">↗</span>
-
-                </a>
-
-
-                <!-- ==================== FACEBOOK ==================== -->
-
-                <a
-                    href="https://www.facebook.com/caudravan7"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="social-card facebook-card"
-                >
-
-                    <div class="social-icon">
-                        <img
-                            src="https://cdn.simpleicons.org/facebook/1877F2"
-                            alt="Facebook"
-                        >
-                    </div>
-
-                    <div class="social-info">
-                        <span class="social-number">03 / C</span>
-                        <h3>Facebook</h3>
-                        <p>Posting updates</p>
-                    </div>
-
-                    <span class="social-arrow">↗</span>
-
-                </a>
-
-
-                <!-- ==================== STEAM ==================== -->
-
-                <a
-                    href="https://steamcommunity.com/profiles/76561198966199279/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="social-card steam-card"
-                >
-
-                    <div class="social-icon">
-                        <img
-                            src="https://cdn.simpleicons.org/steam/1B2838"
-                            alt="Steam"
-                        >
-                    </div>
-
-                    <div class="social-info">
-                        <span class="social-number">03 / D</span>
-                        <h3>Steam</h3>
-                        <p>Game profile</p>
-                    </div>
-
-                    <span class="social-arrow">↗</span>
-
-                </a>
-
-
-                <!-- ==================== DISCORD ==================== -->
-
-                <a
-                    href="https://discord.gg/uNCUzU7gNt"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="social-card discord-card"
-                >
-
-                    <div class="social-icon">
-                        <img
-                            src="https://cdn.simpleicons.org/discord/5865F2"
-                            alt="Discord"
-                        >
-                    </div>
-
-                    <div class="social-info">
-                        <span class="social-number">03 / E</span>
-                        <h3>Discord</h3>
-                        <p>My server</p>
-                    </div>
-
-                    <span class="social-arrow">↗</span>
-
-                </a>
-
-
-                <!-- ==================== TWITCH ==================== -->
-
-                <a
-                    href="https://www.twitch.tv/caudravan"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="social-card twitch-card"
-                >
-
-                    <div class="social-icon">
-                        <img
-                            src="https://cdn.simpleicons.org/twitch/9146FF"
-                            alt="Twitch"
-                        >
-                    </div>
-
-                    <div class="social-info">
-                        <span class="social-number">03 / F</span>
-                        <h3>Twitch</h3>
-                        <p>Streaming</p>
-                    </div>
-
-                    <span class="social-arrow">↗</span>
-
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- ==================== FOOTER ==================== -->
 
         <footer>
-
-            <div class="footer-left">
-                CD <span>♡</span>
-            </div>
-
-            <div class="footer-right">
-                made with ♡
-            </div>
-
+            <p class="contact">
+                <a href="https://www.pixiv.net/en/users/62635387" target="_blank" rel="noopener noreferrer">Pixiv</a>
+                <a href="https://www.youtube.com/@caudravan" target="_blank" rel="noopener noreferrer">YouTube</a>
+                <a href="https://discord.gg/uNCUzU7gNt" target="_blank" rel="noopener noreferrer">Discord</a>
+                <a href="https://github.com/CauDravan" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
         </footer>
-
     </main>
-
-
-    <script src="script.js"></script>
-
 </body>
 </html>
