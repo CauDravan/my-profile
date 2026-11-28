@@ -1,2 +1,1 @@
-# My Profile
-Hello! I’m Catdougan. This is my profile
+Hello! I’m CD. This is my profile
